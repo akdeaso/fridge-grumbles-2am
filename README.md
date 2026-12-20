@@ -13,7 +13,8 @@ own voice at 2 AM.
 
 > 2:13 AM: you ate the Y off Ruby's cake, blamed Biscuit, and shut me on the evidence. Greg, collect your raccoon; Mum is typing.
 
-127 characters. A timestamped theft from a named person's cake, the dog
+127 characters (the count excludes the trailing newline written to
+`entry.txt`). A timestamped theft from a named person's cake, Biscuit
 blamed, the fridge shut on the evidence as an unwilling accomplice, and
 the family consequence already typing.
 

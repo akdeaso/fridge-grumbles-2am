@@ -24,8 +24,8 @@ def main() -> int:
     if not LINE.strip() or len(LINE) > MAX_CHARS:
         print("entry line breaks the length rule", file=sys.stderr)
         return 1
-    if any(ord(ch) < 32 or ord(ch) == 127 for ch in LINE):
-        print("entry line contains control characters", file=sys.stderr)
+    if "\n" in LINE or "\r" in LINE or not LINE.isprintable():
+        print("entry line is not a single printable line", file=sys.stderr)
         return 1
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
